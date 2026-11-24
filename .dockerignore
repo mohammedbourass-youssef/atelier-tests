@@ -1,0 +1,7 @@
+node_modules/
+coverage/
+.scannerwork/
+.git/
+playwright-report/
+test-results/
+*.log
